@@ -1,0 +1,6 @@
+{
+  "name": "SecureRoot AI SOC Dashboard",
+  "description": "Enterprise Security Operations Center (SOC) dashboard tracking active threats, compliance, security posture, and custom AI-powered threat investigations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
